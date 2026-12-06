@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\ToolQuyHoach.csproj": {}
+  },
+  "projects": {
+    "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\ToolQuyHoach.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\ToolQuyHoach.csproj",
+        "projectName": "ToolQuyHoach",
+        "projectPath": "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\ToolQuyHoach.csproj",
+        "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
+        "outputPath": "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.414\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- AutoCAD 2023 chạy trên .NET Framework 4.8 -->
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>ToolQuyHoach</RootNamespace>
+    <AssemblyName>ToolQuyHoach</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- Thư mục cài AutoCAD; đổi nếu dùng phiên bản khác -->
+    <AcadDir>C:\Program Files\Autodesk\AutoCAD 2023</AcadDir>
+    <!-- Không có 2023 (đã gỡ) thì dùng 2024 - cùng đời API, DLL chạy được cả 2 bản -->
+    <AcadDir Condition="!Exists('$(AcadDir)\acdbmgd.dll')">C:\Program Files\Autodesk\AutoCAD 2024</AcadDir>
+    <!-- Phiên bản = thời điểm build (năm.thángngày.giờphút). ToolQuyHoach.Loader so số này để tự cập nhật:
+         chỉ thay khi bản trên link MỚI HƠN bản đang cài -->
+    <FileVersion>$([System.DateTime]::Now.ToString("yyyy.MMdd.HHmm"))</FileVersion>
+    <InformationalVersion>$(FileVersion)</InformationalVersion>
+    <Product>ToolQuyHoach</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Cho phép build net48 mà không cần cài Developer Pack -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Hộp thoại WinForms -->
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <!-- dynamic (kết nối Excel late-binding) -->
+    <Reference Include="Microsoft.CSharp" />
+    <!-- System.Windows.Interop.MSG (bắt phím Tab trong RKH) -->
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Private=false: không copy DLL của AutoCAD ra thư mục output -->
+    <Reference Include="accoremgd">
+      <HintPath>$(AcadDir)\accoremgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="acdbmgd">
+      <HintPath>$(AcadDir)\acdbmgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="acmgd">
+      <HintPath>$(AcadDir)\acmgd.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

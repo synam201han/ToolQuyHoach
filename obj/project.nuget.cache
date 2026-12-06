@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "evpfjvrfNW73q6jOMikZwHzF8JwCVac/DowymsUnwn/dwPQ2+wUoEqZFeOKlgvuNihW4ZNFXtIBjuiKbsqwwtA==",
+  "success": true,
+  "projectFilePath": "D:\\CODE\\TOOLQUYHOACH\\ToolQuyHoach\\ToolQuyHoach.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
