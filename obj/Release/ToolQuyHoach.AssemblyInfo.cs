@@ -12,8 +12,8 @@ using System.Reflection;
 
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToolQuyHoach")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
-[assembly: System.Reflection.AssemblyFileVersionAttribute("2026.1204.2320")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("2026.1204.2320")]
+[assembly: System.Reflection.AssemblyFileVersionAttribute("2026.1206.2219")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("2026.1206.2219")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToolQuyHoach")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToolQuyHoach")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

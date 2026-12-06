@@ -31,3 +31,5 @@ C:\Users\admin\AppData\Local\Temp\tqh_dist_3e84c062c0f24b84902da8cee0865ae6\main
 C:\Users\admin\AppData\Local\Temp\tqh_dist_3e84c062c0f24b84902da8cee0865ae6\main\ToolQuyHoach.pdb
 C:\Users\admin\AppData\Local\Temp\tqh_dist_21500f882f5f45f4902b2941edc25de6\main\ToolQuyHoach.dll
 C:\Users\admin\AppData\Local\Temp\tqh_dist_21500f882f5f45f4902b2941edc25de6\main\ToolQuyHoach.pdb
+C:\Users\admin\AppData\Local\Temp\tqh_dist_ba071b6f953a4113ba20de3985a15777\main\ToolQuyHoach.dll
+C:\Users\admin\AppData\Local\Temp\tqh_dist_ba071b6f953a4113ba20de3985a15777\main\ToolQuyHoach.pdb
